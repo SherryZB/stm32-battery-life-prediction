@@ -1,0 +1,8 @@
+BOOT,BatteryEdgeAI,STM32F103C8T6,TinyMLP-51-32-1,int8,baud=115200
+INFO,features=51,weight_bytes=1796,sysclk_hz=72000000,iter=2000/200
+CASE 0,pred_cycle=1825,ref_cycle=1825,log_cyc_per_inf=65802,log_ns_per_inf=913916,full_cyc_per_inf=66855,full_ns_per_inf=928541
+CASE 1,pred_cycle=2157,ref_cycle=2157,log_cyc_per_inf=66133,log_ns_per_inf=918513,full_cyc_per_inf=67187,full_ns_per_inf=933152
+CASE 2,pred_cycle=794,ref_cycle=794,log_cyc_per_inf=66258,log_ns_per_inf=920250,full_cyc_per_inf=67355,full_ns_per_inf=935486
+CASE 3,pred_cycle=700,ref_cycle=700,log_cyc_per_inf=67075,log_ns_per_inf=931597,full_cyc_per_inf=68154,full_ns_per_inf=946583
+CASE 4,pred_cycle=735,ref_cycle=735,log_cyc_per_inf=66719,log_ns_per_inf=926652,full_cyc_per_inf=67757,full_ns_per_inf=941069
+DONE,BatteryEdgeAI,demo_finished

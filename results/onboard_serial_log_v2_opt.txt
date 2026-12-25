@@ -1,0 +1,6 @@
+CASE 0,pred_cycle=1825,ref_cycle=1825,log_cyc_per_inf=45081,log_ns_per_inf=626125,full_cyc_per_inf=46190,full_ns_per_inf=641527
+CASE 1,pred_cycle=2157,ref_cycle=2157,log_cyc_per_inf=45248,log_ns_per_inf=628444,full_cyc_per_inf=46347,full_ns_per_inf=643708
+CASE 2,pred_cycle=794,ref_cycle=794,log_cyc_per_inf=45288,log_ns_per_inf=629000,full_cyc_per_inf=46372,full_ns_per_inf=644055
+CASE 3,pred_cycle=700,ref_cycle=700,log_cyc_per_inf=45634,log_ns_per_inf=633805,full_cyc_per_inf=46696,full_ns_per_inf=648555
+CASE 4,pred_cycle=735,ref_cycle=735,log_cyc_per_inf=45476,log_ns_per_inf=631611,full_cyc_per_inf=46568,full_ns_per_inf=646777
+DONE,BatteryEdgeAI,demo_finished

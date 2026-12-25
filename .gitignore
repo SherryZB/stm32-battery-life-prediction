@@ -1,0 +1,36 @@
+# Raw data and large caches
+data/raw/
+data/processed/severson_cycles.csv
+data/processed/severson_qdlin_first100.npz
+data/processed/severson_vdlin.npy
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Host runtime logs
+host/logs/
+*.log
+
+# Keil / ARM build outputs and user settings
+firmware/stm32_battery/Objects/
+firmware/stm32_battery/Listings/
+firmware/stm32_battery/DebugConfig/
+*.uvguix*
+*.uvoptx
+*.o
+*.axf
+*.elf
+*.exe
+*.map
+*.lst
+*.lnp
+*.dep
+*.crf
+*.d
+host_test.exe
+host_test
